@@ -1,9 +1,9 @@
 # Managed by Aether: every deploy and rollback rewrites this file. Do not edit by hand.
 # Project: "Hello Go" (228530f1-a061-4bb2-8720-e718de6311ba)
-# Deployment: 3542a15e-f097-4815-98f3-23880acfa8b9 (push of commit 58c60f184898a19870df59ae51d76ef6c0c65a35)
+# Deployment: 2517fa39-a244-4728-8cc5-ad5803f954a8 (push of commit f1822a84560f44f15690181b23b4b2915545346c)
 image:
   repository: "ghcr.io/piyushyadv/hello-go"
-  tag: "58c60f184898a19870df59ae51d76ef6c0c65a35"
+  tag: "f1822a84560f44f15690181b23b4b2915545346c"
 port: 8080
 replicas: 1
 healthCheckPath: "/healthz"
